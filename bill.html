@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bill - Laptop Services</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <h1>🔧 <span class="company-name">ENDHIRAN.AI</span></h1>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="/index.html">Home</a></li>
+                <li><a href="/cart.html" class="cart-link">
+                    Cart <span id="cart-count" class="cart-badge">0</span>
+                </a></li>
+                <li><a href="/login.html">Admin</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container">
+        <div class="bill-actions">
+            <button class="btn btn-primary" id="print-bill">Print Bill</button>
+            <a href="/index.html" class="btn btn-secondary">Back to Home</a>
+        </div>
+
+        <div id="bill-container" class="bill-container">
+            <div class="bill-header">
+                <h1><span class="company-name-highlight">ENDHIRAN.AI</span></h1>
+                <p>Professional Laptop & Motherboard Repair Services</p>
+                <p>Owner: <strong>Mr. Praveen Kumar</strong></p>
+                <p>Website: <a href="https://endiran.ai" target="_blank">endiran.ai</a></p>
+            </div>
+
+            <div class="bill-info">
+                <div class="bill-info-left">
+                    <h3>Bill To:</h3>
+                    <p id="bill-customer-name"></p>
+                    <p id="bill-customer-email"></p>
+                    <p id="bill-customer-phone"></p>
+                </div>
+                <div class="bill-info-right">
+                    <p><strong>Bill Number:</strong> <span id="bill-number"></span></p>
+                    <p><strong>Date:</strong> <span id="bill-date"></span></p>
+                    <p><strong>Status:</strong> <span id="bill-status"></span></p>
+                </div>
+            </div>
+
+            <table class="bill-table">
+                <thead>
+                    <tr>
+                        <th>Service</th>
+                        <th>Quantity</th>
+                        <th>Price</th>
+                        <th>Total</th>
+                    </tr>
+                </thead>
+                <tbody id="bill-items">
+                </tbody>
+            </table>
+
+            <div class="bill-totals">
+                <div class="total-row">
+                    <span>Subtotal:</span>
+                    <span id="bill-subtotal">₹0.00</span>
+                </div>
+                <div class="total-row">
+                    <span>Tax (18%):</span>
+                    <span id="bill-tax">₹0.00</span>
+                </div>
+                <div class="total-row final">
+                    <span>Total Amount:</span>
+                    <span id="bill-total">₹0.00</span>
+                </div>
+            </div>
+
+            <div class="bill-footer">
+                <p>Thank you for your business!</p>
+                <p>For any queries, please contact us.</p>
+                <p><strong>ENDHIRAN.AI</strong> - Laptop Hardware & Motherboard Services</p>
+            </div>
+        </div>
+    </main>
+
+    <script src="/js/main.js"></script>
+    <script src="/js/bill.js"></script>
+</body>
+</html>
+

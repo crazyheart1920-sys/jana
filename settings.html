@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Settings - ENDHIRAN.AI</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <h1>🔧 <span class="company-name">ENDHIRAN.AI</span></h1>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="/index.html">Home</a></li>
+                <li><a href="/services.html">Services</a></li>
+                <li><a href="/appointments.html">Appointments</a></li>
+                <li><a href="/reports.html">Reports</a></li>
+                <li><a href="/settings.html" class="active">Settings</a></li>
+                <li><a href="#" id="logout-link">Logout</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container">
+        <h2>Admin Settings</h2>
+        
+        <div class="settings-container">
+            <div class="settings-card">
+                <h3>Change Credentials</h3>
+                <form id="credentials-form">
+                    <div class="form-group">
+                        <label for="current-password">Current Password *</label>
+                        <input type="password" id="current-password" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="new-username">New Username</label>
+                        <input type="text" id="new-username" placeholder="Leave empty to keep current">
+                        <small>Current: <span id="current-username"></span></small>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="new-password">New Password</label>
+                        <input type="password" id="new-password" placeholder="Leave empty to keep current">
+                    </div>
+                    
+                    <div class="form-actions">
+                        <button type="submit" class="btn btn-primary">Update Credentials</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p><strong>ENDHIRAN.AI</strong> - Laptop Hardware & Motherboard Services</p>
+            <p>Owner: <strong>Mr. Praveen Kumar</strong></p>
+            <p>Website: <a href="https://endiran.ai" target="_blank">endiran.ai</a></p>
+        </div>
+    </footer>
+
+    <div id="notification" class="notification"></div>
+
+    <script src="/js/main.js"></script>
+    <script src="/js/auth.js"></script>
+    <script src="/js/settings.js"></script>
+</body>
+</html>
+

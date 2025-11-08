@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Appointments - Laptop Services</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <h1>🔧 <span class="company-name">ENDHIRAN.AI</span></h1>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="/index.html">Home</a></li>
+                <li><a href="/services.html">Services</a></li>
+                <li><a href="/appointments.html" class="active">Appointments</a></li>
+                <li><a href="/reports.html">Reports</a></li>
+                <li><a href="/settings.html">Settings</a></li>
+                <li><a href="#" id="logout-link">Logout</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container">
+        <div class="page-header">
+            <h2>Appointments Management</h2>
+            <button class="btn btn-primary" id="add-appointment-btn">Add New Appointment</button>
+        </div>
+
+        <div id="appointments-list" class="appointments-table-container">
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th>Customer Name</th>
+                        <th>Phone</th>
+                        <th>Email</th>
+                        <th>Service</th>
+                        <th>Date</th>
+                        <th>Time</th>
+                        <th>Status</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody id="appointments-tbody">
+                    <tr>
+                        <td colspan="8" class="loading">Loading appointments...</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </main>
+
+    <!-- Add/Edit Appointment Modal -->
+    <div id="appointment-modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h3 id="modal-title">Add Appointment</h3>
+            <form id="appointment-form">
+                <input type="hidden" id="appointment-id">
+                
+                <div class="form-group">
+                    <label for="appointment-customer-name">Customer Name *</label>
+                    <input type="text" id="appointment-customer-name" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="appointment-email">Email</label>
+                    <input type="email" id="appointment-email">
+                </div>
+                
+                <div class="form-group">
+                    <label for="appointment-phone">Phone *</label>
+                    <input type="tel" id="appointment-phone" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="appointment-service">Service *</label>
+                    <select id="appointment-service" required>
+                        <option value="">Select a service</option>
+                    </select>
+                </div>
+                
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="appointment-date">Date *</label>
+                        <input type="date" id="appointment-date" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="appointment-time">Time *</label>
+                        <input type="time" id="appointment-time" required>
+                    </div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="appointment-status">Status</label>
+                    <select id="appointment-status">
+                        <option value="pending">Pending</option>
+                        <option value="confirmed">Confirmed</option>
+                        <option value="completed">Completed</option>
+                        <option value="cancelled">Cancelled</option>
+                    </select>
+                </div>
+                
+                <div class="form-actions">
+                    <button type="button" class="btn btn-secondary" id="cancel-appointment">Cancel</button>
+                    <button type="submit" class="btn btn-primary">Save Appointment</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <p><strong>ENDHIRAN.AI</strong> - Laptop Hardware & Motherboard Services</p>
+            <p>Owner: <strong>Mr. Praveen Kumar</strong></p>
+            <p>Website: <a href="https://endiran.ai" target="_blank">endiran.ai</a></p>
+        </div>
+    </footer>
+
+    <div id="notification" class="notification"></div>
+
+    <script src="/js/main.js"></script>
+    <script src="/js/auth.js"></script>
+    <script src="/js/appointments.js"></script>
+</body>
+</html>
+

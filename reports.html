@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reports - Laptop Services</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <h1>🔧 <span class="company-name">ENDHIRAN.AI</span></h1>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="/index.html">Home</a></li>
+                <li><a href="/services.html">Services</a></li>
+                <li><a href="/appointments.html">Appointments</a></li>
+                <li><a href="/reports.html" class="active">Reports</a></li>
+                <li><a href="/settings.html">Settings</a></li>
+                <li><a href="#" id="logout-link">Logout</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container">
+        <h2>Service Reports</h2>
+        
+        <div class="report-controls">
+            <button class="btn btn-primary" id="weekly-report">Weekly Report</button>
+            <button class="btn btn-primary" id="monthly-report">Monthly Report</button>
+        </div>
+
+        <div id="report-container" class="report-container">
+            <div class="report-placeholder">
+                <p>Select a report period to view statistics</p>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p><strong>ENDHIRAN.AI</strong> - Laptop Hardware & Motherboard Services</p>
+            <p>Owner: <strong>Mr. Praveen Kumar</strong></p>
+            <p>Website: <a href="https://endiran.ai" target="_blank">endiran.ai</a></p>
+        </div>
+    </footer>
+
+    <div id="notification" class="notification"></div>
+
+    <script src="/js/main.js"></script>
+    <script src="/js/auth.js"></script>
+    <script src="/js/reports.js"></script>
+</body>
+</html>
+
